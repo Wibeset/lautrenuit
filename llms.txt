@@ -1,0 +1,43 @@
+# L’autre nuit
+
+> L’autre nuit is a free dream journal for iPhone, in French, English and Spanish. It is built to catch a dream in under ten seconds on waking, half-asleep and in the dark: a control in Control Center, on the Lock Screen or on the Action button (or Siri) opens a black and dim-red capture screen that writes the dream as it is told, with dictation on the device only. Later, the dreamer adds a title, people, places, themes and emotions, and whether the dream was lucid or a nightmare; over time the app shows what comes back. It never interprets dreams. No account, no ads, no data collected: dreams stay on the iPhone and in the user's private iCloud, behind Face ID. Made by Wibeset in Canada.
+
+Key facts:
+
+- Platform: iPhone only (not available on Android or the web). Coming soon to the App Store.
+- Price: free, with no ads, no subscription and no account.
+- Capture: Control Center, Lock Screen and Action button control, Lock Screen widget, Siri and Shortcuts; on-device dictation (audio kept until transcribed when the language model is missing, then kept only if the user chooses); saves on its own after a silence.
+- Journal: nights from 6 p.m. to 6 p.m., drafts to complete later, elements (people, places, themes, emotions) gathered across dreams, recurring dreams linked, lucid dreams (with control) and nightmares marked.
+- Apple Intelligence: on supported iPhones, on-device suggestions of a title, punctuation and named elements; optional.
+- Statistics: recall rate, lucid dreams, nightmares, emotions over time, sleep read from Apple Health (read only), forgiving streaks (one missed night per week), fifteen levels from Sleeper to Oneironaut, eighteen milestones, a year in review.
+- Reminders: a morning reminder, an evening intention and reality-check reminders for lucid dreaming.
+- Privacy: no analytics, tracking or server; the app makes no network call; Face ID lock on by default; the developer never receives dreams or audio.
+- Data: backup file, Markdown, PDF and CSV export.
+- Suite: by the makers of Coutume (habits), Reliure (reading), Arpente (walking), Porcom (movies and TV) and Dernier Verre (cocktails).
+
+## Pages
+
+- [Home](https://lautrenuit.app/): features and frequently asked questions
+- [Support](https://lautrenuit.app/support/): contact, the capture control, dictation, audio, Face ID, iCloud, exports
+- [Privacy policy](https://lautrenuit.app/privacy/): what information the app handles (none collected)
+- [How to remember your dreams](https://lautrenuit.app/how-to-remember-your-dreams/): why dreams fade on waking, and what helps you keep them.
+- [Keeping a dream journal](https://lautrenuit.app/dream-journal-app/): what to write down, how to keep at it, and what a journal shows over time.
+- [Lucid dreaming](https://lautrenuit.app/lucid-dreaming-reality-checks/): what a lucid dream is, and the practices that lucid dreamers use.
+
+## Français
+
+- [Accueil](https://lautrenuit.app/fr/)
+- [Assistance](https://lautrenuit.app/fr/assistance/)
+- [Politique de confidentialité](https://lautrenuit.app/fr/confidentialite/)
+- [Se souvenir de ses rêves](https://lautrenuit.app/fr/se-souvenir-de-ses-reves/)
+- [Tenir un journal de rêves](https://lautrenuit.app/fr/journal-de-reves/)
+- [Rêve lucide](https://lautrenuit.app/fr/reve-lucide-tests-de-realite/)
+
+## Español
+
+- [Inicio](https://lautrenuit.app/es/)
+- [Soporte](https://lautrenuit.app/es/soporte/)
+- [Política de privacidad](https://lautrenuit.app/es/privacidad/)
+- [Cómo recordar los sueños](https://lautrenuit.app/es/como-recordar-los-suenos/)
+- [Llevar un diario de sueños](https://lautrenuit.app/es/diario-de-suenos/)
+- [Sueño lúcido](https://lautrenuit.app/es/sueno-lucido-pruebas-de-realidad/)
